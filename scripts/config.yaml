@@ -54,5 +54,5 @@ mods:
     authors: ["HatKid", "ThePhard"]
     tags: ["gameplay-mod"]
     website_url: "https://github.com/PaulHarden/og-j1-board"
-    #cover_art_url: "https://raw.githubusercontent.com/PaulHarden/OG-Eco-Summon/refs/heads/main/ModImage.png"
-    #thumbnail_art_url: "https://raw.githubusercontent.com/PaulHarden/OG-Eco-Summon/refs/heads/main/Thumbnail.png"
+    cover_art_url: "https://githubusercontent.com"
+    thumbnail_art_url: "https://githubusercontent.com"
