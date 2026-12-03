@@ -40,3 +40,19 @@ mods:
     website_url: "https://github.com/PaulHarden/OG-Eco-Summon"
     cover_art_url: "https://raw.githubusercontent.com/PaulHarden/OG-Eco-Summon/refs/heads/main/ModImage.png"
     thumbnail_art_url: "https://raw.githubusercontent.com/PaulHarden/OG-Eco-Summon/refs/heads/main/Thumbnail.png"
+
+  ## Eco Summon + JETBoard Legacy
+
+  jetboard-eco-summon:
+    repo_owner: "PaulHarden"
+    repo_name: "og-j1-board"
+    url: "https://github.com/PaulHarden/og-j1-board"
+    ignore_versions:
+      - "<0.0.1"
+    display_name: "JET-Board + Eco Summoner"
+    description: "HatKid's JET-Board mod combined with instant D-pad Eco Summoning."
+    authors: ["HatKid", "ThePhard"]
+    tags: ["gameplay-mod"]
+    website_url: "https://github.com/PaulHarden/og-j1-board"
+    #cover_art_url: "https://raw.githubusercontent.com/PaulHarden/OG-Eco-Summon/refs/heads/main/ModImage.png"
+    #thumbnail_art_url: "https://raw.githubusercontent.com/PaulHarden/OG-Eco-Summon/refs/heads/main/Thumbnail.png"
