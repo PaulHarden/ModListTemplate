@@ -1,5 +1,5 @@
 metadata:
-  name: "" # set your mod list name here
+  name: "Eco Summoner" # set your mod list name here
 mods:
   # Add your mod(s) here, see examples commented out below
 
@@ -25,28 +25,18 @@ mods:
   #   thumbnail_art_url: "https://raw.githubusercontent.com/OpenGOAL-Mods/jakmods.dev/main/ModImages/RandomizerSmall.png"
 
 
-  ## Here's an example mod entry that targets multiple games, letting you customize images, name, and description per-game
+  ## Eco Summon Mod:
 
-  # daxter-2:
-  #   repo_owner: "OpenGOAL-Mods"
-  #   repo_name: "OG-Daxter2"
-  #   url: "https://github.com/OpenGOAL-Mods/OG-Daxter2"
-  #   ignore_versions:
-  #     - "<0.3.4"
-  #   display_name: "Daxter II / Daxter 3"
-  #   description: "Daxter finally gets his sequel!"
-  #   authors: ["John Smith"]
-  #   tags: ["speedrunning", "gameplay-mod"]
-  #   # website_url: "https://github.com/OpenGOAL-Mods/OG-Daxter2/blob/main/README.md"
-  #   per_game_config:
-  #     jak2:
-  #       release_date_override: "2023-11-04"
-  #       cover_art_url: "https://raw.githubusercontent.com/OpenGOAL-Mods/OG-Daxter2/main/daxter2bg.png"
-  #       thumbnail_art_url: "https://raw.githubusercontent.com/OpenGOAL-Mods/OG-Daxter2/refs/heads/main/dax2thumb.png"
-  #       display_name: "Daxter II"
-  #     jak3:
-  #       release_date_override: "2026-04-01"
-  #       cover_art_url: "https://raw.githubusercontent.com/OpenGOAL-Mods/OG-Daxter2/refs/heads/main/dax3.png"
-  #       thumbnail_art_url: "https://raw.githubusercontent.com/OpenGOAL-Mods/OG-Daxter2/refs/heads/main/dax3.png"
-  #       display_name: "Daxter 3"
-  #       description: "Daxter's trilogy is finally complete!"
+  eco-summon:
+    repo_owner: "PaulHarden"
+    repo_name: "OG-Eco-Summon"
+    url: "https://github.com/PaulHarden/OG-Eco-Summon"
+    ignore_versions:
+      - "<0.0.1"
+    display_name: "Eco Summoner"
+    description: "Summon eco instantly like a spell with the D-pad buttons."
+    authors: ["ThePhard"]
+    tags: ["gameplay-mod"]
+    website_url: "https://github.com/PaulHarden/OG-Eco-Summon"
+    cover_art_url: "https://raw.githubusercontent.com/PaulHarden/OG-Eco-Summon/refs/heads/main/ModImage.png"
+    thumbnail_art_url: "https://raw.githubusercontent.com/PaulHarden/OG-Eco-Summon/refs/heads/main/Thumbnail.png"
