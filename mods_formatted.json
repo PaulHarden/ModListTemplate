@@ -17,6 +17,27 @@
       ],
       "versions": [
         {
+          "version": "0.0.3",
+          "publishedDate": "2026-12-03T03:39:57Z",
+          "supportedGames": [
+            "jak1"
+          ],
+          "settings": {
+            "decompConfigOverride": "",
+            "shareVanillaSaves": false
+          },
+          "assets": {
+            "windows": "https://github.com/PaulHarden/OG-Eco-Summon/releases/download/v0.0.3/windows-v0.0.3.zip",
+            "linux": "https://github.com/PaulHarden/OG-Eco-Summon/releases/download/v0.0.3/linux-v0.0.3.tar.gz",
+            "macos": "https://github.com/PaulHarden/OG-Eco-Summon/releases/download/v0.0.3/macos-intel-v0.0.3.tar.gz"
+          },
+          "assetDownloadCounts": {
+            "windows": 0,
+            "linux": 0,
+            "macos": 0
+          }
+        },
+        {
           "version": "0.0.2",
           "publishedDate": "2026-12-03T03:28:14Z",
           "supportedGames": [
@@ -99,7 +120,7 @@
             "macos": "https://github.com/PaulHarden/og-j1-board/releases/download/v0.0.8/macos-intel-v0.0.8.tar.gz"
           },
           "assetDownloadCounts": {
-            "windows": 0,
+            "windows": 1,
             "linux": 0,
             "macos": 1
           }
@@ -137,5 +158,5 @@
     }
   },
   "texturePacks": {},
-  "lastUpdated": "2026-12-03T03:39:52.430Z"
+  "lastUpdated": "2026-12-03T03:40:51.634Z"
 }
